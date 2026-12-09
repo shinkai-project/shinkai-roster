@@ -1,5 +1,5 @@
 {
- "ver": "2026-12-09-2118",
+ "ver": "2026-12-10-0231",
  "members": [
   {
    "h": "0942066eed959162399dae55c06dd7c8bad47d3ecd2b751c2651cdb6bde24fa5",
@@ -137,6 +137,15 @@
    "bp": 0
   },
   {
+   "h": "3c4680b88bb480584fe060897359ef95585ae0aada8ad6a37d5926f7dd1ffdc1",
+   "kind": 1,
+   "name": "アキ",
+   "logo": 13,
+   "title": "深海の住民",
+   "ap": 0,
+   "bp": 0
+  },
+  {
    "h": "ecab15a0dc5f41e30a1dc80e0a810b1ab7d2194cc98220c6f35a5fdf4e69a4ae",
    "kind": 1,
    "name": "アオ",
@@ -170,6 +179,15 @@
    "logo": 13,
    "title": "運び屋",
    "ap": 60,
+   "bp": 0
+  },
+  {
+   "h": "fca6770500d10969fb917225efd67574d80c05ee9e6d2462451031f89fda6ecf",
+   "kind": 1,
+   "name": "イズミ",
+   "logo": 13,
+   "title": "深海の住民",
+   "ap": 0,
    "bp": 0
   },
   {
